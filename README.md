@@ -1,6 +1,6 @@
 # DMVPN-Fase-3-Hub-y-Spoke-con-IKEv2
 
-![](file:///C:/Users/HELDRY~1/AppData/Local/Temp/msohtmlclip1/01/clip_image002.gif)
+<img width="654" height="276" alt="image" src="https://github.com/user-attachments/assets/edfcc30b-66cc-4465-95dc-13ea7e5fda80" />
 
 **LABORATORIO DE NETWORKING**
 
